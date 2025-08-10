@@ -1,0 +1,14 @@
+{
+  "app/page.tsx -> @/components/Globe": {
+    "id": 900,
+    "files": [
+      "static/chunks/b055d1fb.73f85b3995f39117.js",
+      "static/chunks/b536a0f1.a965fc56eb9597c2.js",
+      "static/chunks/bd904a5c.5ebbbac051463f94.js",
+      "static/chunks/5e094596.4a0dd2bf822a2c8e.js",
+      "static/chunks/8ffc485e.483659634e9dc66a.js",
+      "static/chunks/784.d688a9780da8f0af.js",
+      "static/chunks/900.128db3c4b2ebc11c.js"
+    ]
+  }
+}

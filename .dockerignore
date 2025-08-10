@@ -1,0 +1,15 @@
+# Ignore node modules and build artifacts
+node_modules
+npm-debug.log
+.next/cache
+.next/trace
+.next/BUILD_ID
+out
+.DS_Store
+.git
+.gitignore
+*.swp
+*.local
+.env
+.env.*
+.vscode
